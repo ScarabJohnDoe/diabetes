@@ -1,0 +1,23 @@
+# ============================================================
+# requirements.txt — Prediksi Risiko Diabetes
+# ============================================================
+# Install dengan: pip install -r requirements.txt
+
+# Core data science
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Model tambahan (opsional tapi direkomendasikan)
+xgboost>=2.0.0
+
+# Visualisasi (digunakan di train_model.py)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Aplikasi web
+streamlit>=1.28.0
+
+# Unduh dataset dari UCI (opsional — fallback URL tersedia)
+ucimlrepo>=0.0.6

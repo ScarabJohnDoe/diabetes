@@ -1,0 +1,183 @@
+{
+  "model_klinis": {
+    "model_name": "XGBoost",
+    "features": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi",
+      "HbA1c_level",
+      "blood_glucose_level"
+    ],
+    "feature_importance": {
+      "gender": 0.0175479743629694,
+      "age": 0.041247595101594925,
+      "hypertension": 0.044461946934461594,
+      "heart_disease": 0.052785683423280716,
+      "smoking_history": 0.015954848378896713,
+      "bmi": 0.024076594039797783,
+      "HbA1c_level": 0.5428240299224854,
+      "blood_glucose_level": 0.2611013352870941
+    },
+    "metrics": {
+      "Accuracy": 0.9692421130247011,
+      "Sensitivity": 0.6931883228391529,
+      "Specificity": 0.997215777262181,
+      "Precision": 0.9618745035742653,
+      "Recall": 0.6931883228391529,
+      "F1-Score": 0.8057218895542249,
+      "ROC-AUC": 0.9777079235600439
+    },
+    "all_results": {
+      "Logistic Regression": {
+        "Accuracy": 0.9571812292621267,
+        "Sensitivity": 0.6279336004579279,
+        "Specificity": 0.9905452436194896,
+        "Precision": 0.8706349206349207,
+        "Recall": 0.6279336004579279,
+        "F1-Score": 0.7296308613235784,
+        "ROC-AUC": 0.9560340265114741
+      },
+      "Random Forest": {
+        "Accuracy": 0.9690314425659662,
+        "Sensitivity": 0.6760160274756726,
+        "Specificity": 0.9987238979118329,
+        "Precision": 0.9817123857024106,
+        "Recall": 0.6760160274756726,
+        "F1-Score": 0.800677966101695,
+        "ROC-AUC": 0.9716308667028795
+      },
+      "Gradient Boosting": {
+        "Accuracy": 0.9689261073365987,
+        "Sensitivity": 0.6931883228391529,
+        "Specificity": 0.9968677494199536,
+        "Precision": 0.9573122529644269,
+        "Recall": 0.6931883228391529,
+        "F1-Score": 0.8041168658698539,
+        "ROC-AUC": 0.9778382762893498
+      },
+      "XGBoost": {
+        "Accuracy": 0.9692421130247011,
+        "Sensitivity": 0.6931883228391529,
+        "Specificity": 0.997215777262181,
+        "Precision": 0.9618745035742653,
+        "Recall": 0.6931883228391529,
+        "F1-Score": 0.8057218895542249,
+        "ROC-AUC": 0.9777079235600439
+      }
+    },
+    "cv_auc_mean": 0.9717747823591587,
+    "cv_auc_std": 0.012077909136634613,
+    "dataset": {
+      "primary": "diabetes_prediction_cleaned.csv (94K, Kaggle 2023 — cleaned)",
+      "secondary": "diabetes_cleaned.csv (Pima Indians, UCI/NIDDK, Smith et al. 1988 — cleaned)",
+      "n_total": 94935,
+      "n_train": 75948,
+      "n_test": 18987
+    }
+  },
+  "model_gejala": {
+    "model_name": "Logistic Regression",
+    "features": [
+      "age",
+      "gender",
+      "polyuria",
+      "polydipsia",
+      "sudden_weight_loss",
+      "weakness",
+      "polyphagia",
+      "genital_thrush",
+      "visual_blurring",
+      "itching",
+      "irritability",
+      "delayed_healing",
+      "partial_paresis",
+      "muscle_stiffness",
+      "alopecia",
+      "obesity"
+    ],
+    "feature_importance": {
+      "age": 0.3242693906868344,
+      "gender": 0.0,
+      "polyuria": 0.0,
+      "polydipsia": 0.0,
+      "sudden_weight_loss": 0.0,
+      "weakness": 0.0,
+      "polyphagia": 0.0,
+      "genital_thrush": 0.0,
+      "visual_blurring": 0.0,
+      "itching": 0.0,
+      "irritability": 0.0,
+      "delayed_healing": 0.0,
+      "partial_paresis": 0.0,
+      "muscle_stiffness": 0.0,
+      "alopecia": 0.0,
+      "obesity": 0.0
+    },
+    "metrics": {
+      "Accuracy": 0.6538461538461539,
+      "Sensitivity": 1.0,
+      "Specificity": 0.1,
+      "Precision": 0.64,
+      "Recall": 1.0,
+      "F1-Score": 0.7804878048780488,
+      "ROC-AUC": 0.6101562500000001
+    },
+    "all_results": {
+      "Logistic Regression": {
+        "Accuracy": 0.6538461538461539,
+        "Sensitivity": 1.0,
+        "Specificity": 0.1,
+        "Precision": 0.64,
+        "Recall": 1.0,
+        "F1-Score": 0.7804878048780488,
+        "ROC-AUC": 0.6101562500000001
+      },
+      "Random Forest": {
+        "Accuracy": 0.5576923076923077,
+        "Sensitivity": 0.78125,
+        "Specificity": 0.2,
+        "Precision": 0.6097560975609756,
+        "Recall": 0.78125,
+        "F1-Score": 0.684931506849315,
+        "ROC-AUC": 0.476171875
+      },
+      "Gradient Boosting": {
+        "Accuracy": 0.49038461538461536,
+        "Sensitivity": 0.59375,
+        "Specificity": 0.325,
+        "Precision": 0.5846153846153846,
+        "Recall": 0.59375,
+        "F1-Score": 0.5891472868217055,
+        "ROC-AUC": 0.50859375
+      },
+      "XGBoost": {
+        "Accuracy": 0.49038461538461536,
+        "Sensitivity": 0.59375,
+        "Specificity": 0.325,
+        "Precision": 0.5846153846153846,
+        "Recall": 0.59375,
+        "F1-Score": 0.5891472868217055,
+        "ROC-AUC": 0.508984375
+      }
+    },
+    "cv_auc_mean": 0.5972656249999999,
+    "cv_auc_std": 0.04732869629689861,
+    "dataset": {
+      "primary": "UCI Early Stage Diabetes Risk Prediction (ID 529)",
+      "reference": "Islam et al. (2020). DOI: 10.1007/978-981-13-8798-2_12",
+      "n_total": 520,
+      "n_train": 416,
+      "n_test": 104
+    }
+  },
+  "references": [
+    "Islam, M.M.F., et al. (2020). Likelihood prediction of diabetes at early stage. Computer Vision and Machine Intelligence in Medical Image Analysis, pp.113-125. Springer. DOI: 10.1007/978-981-13-8798-2_12",
+    "Smith, J.W., et al. (1988). Using the ADAP learning algorithm to forecast the onset of diabetes mellitus. Proc. Annual Symposium on Computer Application in Medical Care, pp.261-265.",
+    "Uçar, M.G. (2023). Diabetes Prediction Dataset (100K). Kaggle. https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset",
+    "American Diabetes Association. (2024). Standards of Care in Diabetes—2024. Diabetes Care, 47(Supplement 1). DOI: 10.2337/dc24-Sint",
+    "International Diabetes Federation. (2023). IDF Diabetes Atlas, 11th ed. https://diabetesatlas.org"
+  ]
+}

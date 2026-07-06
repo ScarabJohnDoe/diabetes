@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files (tidak perlu di-commit ke GitHub)
+data/*.png
+data/eda_*.png
+data/roc_*.png
+data/feature_importance.png
+data/fi_*.png
+data/korelasi_*.png
+
+# Jangan exclude: data/diabetes_risk.csv dan models/*.pkl (diperlukan untuk deploy)
